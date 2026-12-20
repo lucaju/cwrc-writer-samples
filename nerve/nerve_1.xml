@@ -16,7 +16,7 @@
 		<body>
 			<div type="letter">
 				<head>
-					<title><persName key="Russell, Bertrand, 1872-1970." ref="http://viaf.org/viaf/36924137" ana="webannotation:http://temp.lincsproject.ca/1n6hbFFibDG">Bertrand Russell</persName> to Patricia Spence - October 21, 1935</title>
+					<title>Bertrand Russell to <persName key="Spence, William Blundell" ref="http://vocab.getty.edu/ulan/500008792" ana="webannotation:http://temp.lincsproject.ca/qkl6cYzIbth">Patricia Spence</persName> - October 21, 1935</title>
 				</head>
 				<opener>
 					<note>
@@ -44,94 +44,118 @@
 	<standOff type="annotation">
 		<xenoData>
 			<rdf:RDF>
-				<rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/" rdf:about="http://temp.lincsproject.ca/1n6hbFFibDG">
+				
+<rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/" rdf:about="http://temp.lincsproject.ca/qkl6cYzIbth">
 <![CDATA[{
     "@context": [
         "http://www.w3.org/ns/anno.jsonld",
-        "https://www.cidoc-crm.org/cidoc-crm/json-ld_context.jsonld",
-        "https://wa.lincsproject.ca/v1/ns/anno.jsonld"
+        "http://cidoc-crm.org/cidoc-crm/json-ld_context.jsonld",
+        "http://wa.lincsproject.ca/v1/ns/anno.jsonld"
     ],
-    "id": "http://temp.lincsproject.ca/1n6hbFFibDG",
-    "type": [
-        "Annotation",
-        "crm:E33_Linguistic_Object"
-    ],
-    "motivation": "oa:identifying",
-    "created": "2026-03-18T00:56:16.764Z",
+    "id": "http://temp.lincsproject.ca/qkl6cYzIbth",
+    "type": "Annotation",
+    "motivation": "identifying",
+    "created": "2026-12-20T03:17:05.286Z",
     "creator": {
         "id": "https://github.com/lucaju",
-        "type": "crm:E21_Person",
-        "name": "Luciano Frizzera"
+        "type": "Person",
+        "name": "Luciano Frizzera",
+        "label": "Luciano Frizzera"
     },
     "generator": {
-        "id": "https://nerve.lincsproject.ca",
-        "type": [
-            "Software",
-            "crm:E73_Information_Object"
-        ],
-        "P16_used_specific_object": "https://nerve.lincsproject.ca",
+        "id": "https://nerve.stage.lincsproject.ca",
+        "type": "Software",
         "name": "NERVE",
-        "softwareVersion": "0.2.1"
+        "label": "NERVE",
+        "softwareVersion": "0.6.0"
     },
     "target": {
-        "id": "/target/64E1uLFWOw7",
+        "id": "http://temp.lincsproject.ca/qkl6cYzIbth/target/Kpz1c6ZgOwB",
         "type": [
             "SpecificResource",
-            "crm:E73_Information_Object"
+            "E73_Information_Object"
         ],
-        "source": {
-            "id": "https://raw.githubusercontent.com/LEAF-VRE/LEAF-templates/refs/heads/main/samples/russell_letter.xml",
-            "type": "crm:D1_Digital_Object",
-            "format": "application/tei+xml",
-            "language": "en",
-            "P1_is_identified_by": {
-                "id": "https://raw.githubusercontent.com/LEAF-VRE/LEAF-templates/refs/heads/main/samples/russell_letter.xml/title",
-                "type": "crm:E33_E41_Linguistic_Appellation",
-                "title": "Sample Document Title"
-            }
+        "label": {
+            "@value": "Sample Document Title containing \"Patricia Spence\"",
+            "@lang": "en"
         },
+        "format": "application/tei+xml",
         "selector": [
             {
-                "id": "/target/64E1uLFWOw7/selector/textPosition/WKdcnLh1P2X",
-                "type": [
-                    "TextPositionSelector",
-                    "crm:E73_Information_Object"
-                ],
-                "start": 18,
-                "end": 34,
-                "refinedBy": {
-                    "id": "/target/64E1uLFWOw7/selector/textQuote/istMpDX6zSZ",
-                    "type": [
-                        "TextQuoteSelector",
-                        "crm:E33_Linguistic_Object"
-                    ],
-                    "exact": "Bertrand Russell",
-                    "prefix": "\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t",
-                    "suffix": "to Patricia Spence - October 21, 1935\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tBad writing due to shaky trainIn train\n\t\t\t\t\t\t\tOslo to Bergen\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t21"
+                "id": "http://temp.lincsproject.ca/qkl6cYzIbth/target/Kpz1c6ZgOwB/selector/-seX2zARevF",
+                "type": "TextPositionSelector",
+                "start": 38,
+                "end": 53,
+                "label": {
+                    "@value": "\"Patricia Spence\" snippet from Sample Document Title",
+                    "@lang": "en"
                 }
             },
             {
-                "id": "/target/64E1uLFWOw7/selector/css/CjtYREVE3gH",
-                "type": [
-                    "CssSelector",
-                    "crm:E73_Information_Object"
-                ],
-                "value": "[ana~=webannotation:http://temp.lincsproject.ca/1n6hbFFibDG]"
+                "id": "http://temp.lincsproject.ca/qkl6cYzIbth/target/Kpz1c6ZgOwB/selector/PcsJMgT0KpD",
+                "type": "TextQuoteSelector",
+                "exact": "Patricia Spence",
+                "prefix": "\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBertrand Russell to",
+                "suffix": "- October 21, 1935\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tBad writing due to shaky trainIn train\n\t\t\t\t\t\t\tOslo to Bergen\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t21",
+                "label": {
+                    "@value": "\"Patricia Spence\" snippet from Sample Document Title",
+                    "@lang": "en"
+                }
+            },
+            {
+                "id": "http://temp.lincsproject.ca/qkl6cYzIbth/target/Kpz1c6ZgOwB/selector/3_bVCYlMh46",
+                "type": "CssSelector",
+                "value": "[ana~=webannotation:http://temp.lincsproject.ca/qkl6cYzIbth]",
+                "label": {
+                    "@value": "\"Patricia Spence\" snippet from Sample Document Title",
+                    "@lang": "en"
+                }
             }
-        ]
+        ],
+        "source": {
+            "id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/nerve/nerve_1.xml",
+            "type": [
+                "crmdig:D1_Digital_Object",
+                "E33_Linguistic_Object"
+            ],
+            "label": {
+                "@value": "Sample Document Title",
+                "@lang": "en"
+            },
+            "P106_is_composed_of": "http://temp.lincsproject.ca/qkl6cYzIbth/target/Kpz1c6ZgOwB",
+            "P72_has_language": "lexvo:en",
+            "P1_is_identified_by": {
+                "id": "http://temp.lincsproject.ca/qkl6cYzIbth/target/Kpz1c6ZgOwB/source/P1_is_identified_by/WRDVRflcm4j",
+                "type": "E33_E41_Linguistic_Appellation",
+                "label": {
+                    "@value": "Title of Sample Document Title",
+                    "@lang": "en"
+                },
+                "P190_has_symbolic_content": "Sample Document Title"
+            }
+        },
+        "P67_refers_to": "http://vocab.getty.edu/ulan/500008792",
+        "P190_has_symbolic_content": "Patricia Spence"
+    },
+    "label": {
+        "@value": "\"Patricia Spence\" identifying Spence, William Blundell in Sample Document Title",
+        "@lang": "en"
     },
     "body": {
-        "id": "http://viaf.org/viaf/36924137",
-        "type": "crm:E21_Person",
-        "label": "Russell, Bertrand, 1872-1970.",
-        "description": "Russell, Bertrand"
-    },
-    "P2_has_type": [
-        "oa:identifying"
-    ]
+        "id": "http://vocab.getty.edu/ulan/500008792",
+        "type": "E21_Person",
+        "label": "Spence, William Blundell",
+        "description": ""
+    }
 }]]>
-				</rdf:Description>
-			</rdf:RDF>
-		</xenoData>
+				
+</rdf:Description>
+			
+</rdf:RDF>
+		
+		
+</xenoData>
+	
 	</standOff>
+
 </TEI>
