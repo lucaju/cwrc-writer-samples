@@ -21,7 +21,7 @@
 				<opener>
 					<note>
 						<p>Bad writing due to shaky train</p><p>In train</p><p>
-							Oslo to Bergen</p>
+							<placeName key="Oslo Airport, Gardermoen" ref="https://sws.geonames.org/3156088" ana="webannotation:http://temp.lincsproject.ca/4jI_sXObm7P">Oslo</placeName> to Bergen</p>
 					</note>
 					<dateline>
 						<date cert="high" when="1935-10-21">21.10.35</date>
@@ -146,6 +146,112 @@
         "type": "E21_Person",
         "label": "Spence, William Blundell",
         "description": ""
+    }
+}]]>
+				
+</rdf:Description>
+				
+<rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/" rdf:about="http://temp.lincsproject.ca/4jI_sXObm7P">
+<![CDATA[{
+    "@context": [
+        "http://www.w3.org/ns/anno.jsonld",
+        "http://cidoc-crm.org/cidoc-crm/json-ld_context.jsonld",
+        "http://wa.lincsproject.ca/v1/ns/anno.jsonld"
+    ],
+    "id": "http://temp.lincsproject.ca/4jI_sXObm7P",
+    "type": "Annotation",
+    "motivation": "identifying",
+    "created": "2026-12-20T03:18:47.697Z",
+    "creator": {
+        "id": "https://github.com/lucaju",
+        "type": "Person",
+        "name": "Luciano Frizzera",
+        "label": "Luciano Frizzera"
+    },
+    "generator": {
+        "id": "https://nerve.stage.lincsproject.ca",
+        "type": "Software",
+        "name": "NERVE",
+        "label": "NERVE",
+        "softwareVersion": "0.6.0"
+    },
+    "target": {
+        "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9",
+        "type": [
+            "SpecificResource",
+            "E73_Information_Object"
+        ],
+        "label": {
+            "@value": "Sample Document Title containing \"Oslo\"",
+            "@lang": "en"
+        },
+        "format": "application/tei+xml",
+        "selector": [
+            {
+                "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9/selector/KYIkJP0mezN",
+                "type": "TextPositionSelector",
+                "start": 141,
+                "end": 145,
+                "label": {
+                    "@value": "\"Oslo\" snippet from Sample Document Title",
+                    "@lang": "en"
+                }
+            },
+            {
+                "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9/selector/-UhSmAMN5Je",
+                "type": "TextQuoteSelector",
+                "exact": "Oslo",
+                "prefix": "\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBertrand Russell to Patricia Spence - October 21, 1935\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tBad writing due to shaky trainIn train\n\t\t\t\t\t\t",
+                "suffix": "to Bergen\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t21",
+                "label": {
+                    "@value": "\"Oslo\" snippet from Sample Document Title",
+                    "@lang": "en"
+                }
+            },
+            {
+                "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9/selector/NSX8OBEh5_9",
+                "type": "CssSelector",
+                "value": "[ana~=webannotation:http://temp.lincsproject.ca/4jI_sXObm7P]",
+                "label": {
+                    "@value": "\"Oslo\" snippet from Sample Document Title",
+                    "@lang": "en"
+                }
+            }
+        ],
+        "source": {
+            "id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/nerve/nerve_1.xml",
+            "type": [
+                "crmdig:D1_Digital_Object",
+                "E33_Linguistic_Object"
+            ],
+            "label": {
+                "@value": "Sample Document Title",
+                "@lang": "en"
+            },
+            "P106_is_composed_of": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9",
+            "P72_has_language": "lexvo:en",
+            "P1_is_identified_by": {
+                "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9/source/P1_is_identified_by/gA5KQgqdlXg",
+                "type": "E33_E41_Linguistic_Appellation",
+                "label": {
+                    "@value": "Title of Sample Document Title",
+                    "@lang": "en"
+                },
+                "P190_has_symbolic_content": "Sample Document Title"
+            }
+        },
+        "P67_refers_to": "https://sws.geonames.org/3156088",
+        "P190_has_symbolic_content": "Oslo"
+    },
+    "label": {
+        "@value": "\"Oslo\" identifying Oslo Airport, Gardermoen in Sample Document Title",
+        "@lang": "en"
+    },
+    "body": {
+        "id": "https://sws.geonames.org/3156088",
+        "type": "E53_Place",
+        "label": "Oslo Airport, Gardermoen",
+        "description": "Akershus, Ullensaker, NO"
     }
 }]]>
 				
