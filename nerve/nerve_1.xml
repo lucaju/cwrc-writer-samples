@@ -21,7 +21,7 @@
 				<opener>
 					<note>
 						<p>Bad writing due to shaky train</p><p>In train</p><p>
-							<placeName key="Oslo Airport, Gardermoen" ref="https://sws.geonames.org/3156088" ana="webannotation:http://temp.lincsproject.ca/4jI_sXObm7P">Oslo</placeName> to Bergen</p>
+							<placeName key="Oslo Airport, Gardermoen" ref="https://sws.geonames.org/3156088" ana="webannotation:http://temp.lincsproject.ca/jsgJuWCkC55">Oslo</placeName> to Bergen</p>
 					</note>
 					<dateline>
 						<date cert="high" when="1935-10-21">21.10.35</date>
@@ -151,17 +151,17 @@
 				
 </rdf:Description>
 				
-<rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/" rdf:about="http://temp.lincsproject.ca/4jI_sXObm7P">
+<rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/" rdf:about="http://temp.lincsproject.ca/jsgJuWCkC55">
 <![CDATA[{
     "@context": [
         "http://www.w3.org/ns/anno.jsonld",
         "http://cidoc-crm.org/cidoc-crm/json-ld_context.jsonld",
         "http://wa.lincsproject.ca/v1/ns/anno.jsonld"
     ],
-    "id": "http://temp.lincsproject.ca/4jI_sXObm7P",
+    "id": "http://temp.lincsproject.ca/jsgJuWCkC55",
     "type": "Annotation",
     "motivation": "identifying",
-    "created": "2026-12-20T03:18:47.697Z",
+    "created": "2026-12-20T03:19:20.301Z",
     "creator": {
         "id": "https://github.com/lucaju",
         "type": "Person",
@@ -176,7 +176,7 @@
         "softwareVersion": "0.6.0"
     },
     "target": {
-        "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9",
+        "id": "http://temp.lincsproject.ca/jsgJuWCkC55/target/1CDfspZdM8p",
         "type": [
             "SpecificResource",
             "E73_Information_Object"
@@ -188,7 +188,7 @@
         "format": "application/tei+xml",
         "selector": [
             {
-                "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9/selector/KYIkJP0mezN",
+                "id": "http://temp.lincsproject.ca/jsgJuWCkC55/target/1CDfspZdM8p/selector/JnKp--d1o2I",
                 "type": "TextPositionSelector",
                 "start": 141,
                 "end": 145,
@@ -198,7 +198,7 @@
                 }
             },
             {
-                "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9/selector/-UhSmAMN5Je",
+                "id": "http://temp.lincsproject.ca/jsgJuWCkC55/target/1CDfspZdM8p/selector/P3ubRI-Szuz",
                 "type": "TextQuoteSelector",
                 "exact": "Oslo",
                 "prefix": "\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBertrand Russell to Patricia Spence - October 21, 1935\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tBad writing due to shaky trainIn train\n\t\t\t\t\t\t",
@@ -209,9 +209,9 @@
                 }
             },
             {
-                "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9/selector/NSX8OBEh5_9",
+                "id": "http://temp.lincsproject.ca/jsgJuWCkC55/target/1CDfspZdM8p/selector/yUHx2VSwJaw",
                 "type": "CssSelector",
-                "value": "[ana~=webannotation:http://temp.lincsproject.ca/4jI_sXObm7P]",
+                "value": "[ana~=webannotation:http://temp.lincsproject.ca/jsgJuWCkC55]",
                 "label": {
                     "@value": "\"Oslo\" snippet from Sample Document Title",
                     "@lang": "en"
@@ -228,10 +228,10 @@
                 "@value": "Sample Document Title",
                 "@lang": "en"
             },
-            "P106_is_composed_of": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9",
+            "P106_is_composed_of": "http://temp.lincsproject.ca/jsgJuWCkC55/target/1CDfspZdM8p",
             "P72_has_language": "lexvo:en",
             "P1_is_identified_by": {
-                "id": "http://temp.lincsproject.ca/4jI_sXObm7P/target/DlOVQApSHd9/source/P1_is_identified_by/gA5KQgqdlXg",
+                "id": "http://temp.lincsproject.ca/jsgJuWCkC55/target/1CDfspZdM8p/source/P1_is_identified_by/U9wtM9VNjuX",
                 "type": "E33_E41_Linguistic_Appellation",
                 "label": {
                     "@value": "Title of Sample Document Title",
@@ -260,8 +260,12 @@
 </rdf:RDF>
 		
 		
+
+		
 </xenoData>
 	
+	
 	</standOff>
+
 
 </TEI>
