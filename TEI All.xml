@@ -10,20 +10,19 @@
            <sourceDesc>
               <p>Created from original research by members of CWRC/CSÉC unless otherwise noted.</p>
            </sourceDesc>
-        </fileDesc>
-        
+        </fileDesc>   
      <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData></teiHeader>
      <text>
         <body>
            <div type="letter">
               <head>
-                 <title><persName><persName key="sample" ref="http://www.wikidata.org/entity/Q12334450"><persName type="real"><persName key="Sample" ref="http://www.wikidata.org/entity/Q20997795" type="monster">Sample</persName></persName></persName></persName> Letter - <persName key="Bertrand, Carl" ref="http://viaf.org/viaf/9981159477930727990007/">Bertrand</persName> <persName key="Russell, Bertrand, 1872-1970." ref="http://viaf.org/viaf/36924137">Russell</persName> to Patricia Spence - <persName key="Matthews, David 1938 October 31-" ref="http://viaf.org/viaf/9884162669591855500005/" role="ard">October</persName> 21, 1935</title>
+                 <title>Sample Letter - Bertrand Russell to Patricia Spence - October 21, 1935</title>
               </head>
               <opener>
                  <note>
                     <p>Bad writing due to shaky train</p><p>In train</p><p>
-                       <placeName cert="high" key="Oslo (Norway)" ref="http://viaf.org/viaf/6073159478308927990004/">Oslo</placeName>
-                       to <placeName key="Bergen-Bleckmar" ref="http://viaf.org/viaf/9704147270399135700005/" cert="low">Bergen</placeName></p>
+                       Oslo
+                       to Bergen</p>
                  </note>
                  <dateline>
                     21.10.35
@@ -31,17 +30,17 @@
                
               </opener>
               
-              <p xml:id="p1">When 1<hi rend="superscript">st</hi> I <persName key="Reached" ref="http://www.wikidata.org/entity/Q7300209" type="fictional">reached</persName> <persName key="Ibsen, Henrik, 1828-1906." ref="http://viaf.org/viaf/71378383" ana="test">Oslo</persName> yesterday <persName key="evening" ref="http://www.wikidata.org/entity/Q7725" cert="medium" role="adp" type="bibliocal">evening</persName>, <eventName><persName>Brynjulf</persName></eventName> Bull should have been there to meet
-                 me, but wasn't. He is not on the <persName key="Telephone" ref="http://www.wikidata.org/entity/Q188770" cert="medium" type="real">telephone</persName>, so I took a taxi to his address, which
-                 turned out to be a <persName key="Ravi Gupta" ref="http://www.wikidata.org/entity/Q42764850" type="fictional">students</persName>' club with no one about on Sundays, so I went to a hotel
-                 <persName key="haptic perception" ref="http://www.wikidata.org/entity/Q1289489" type="both">feeling</persName> rather non-plussed. But presently he turned up. He had got the<pb cert="high" xml:space="default" n="2"/>
+              <p xml:id="p1">When 1<hi rend="superscript">st</hi> I reached Oslo yesterday evening, Brynjulf Bull should have been there to meet
+                 me, but wasn't. He is not on the telephone, so I took a taxi to his address, which
+                 turned out to be a students' club with no one about on Sundays, so I went to a hotel
+                 feeling rather non-plussed. But presently he turned up. He had got the<pb cert="high" xml:space="default" n="2"/>
                  time of my arrival wrong, and 
                     when
                     
                   he had found he had missed me he phoned to every hotel in Oslo till he hit
                  on the right one. He left me at 10, and then I had to do a Sunday Referee article.
                  Today my journey lasts from 9 till 9 - fortunately one of the most beautiful railway
-                 journeys in the world. <persName key="Tomorrow" ref="http://www.wikidata.org/entity/Q541092">Tomorrow</persName> I lecture at Bergen to the Anglo-Norwegian
+                 journeys in the world. Tomorrow I lecture at Bergen to the Anglo-Norwegian
                  Society. Next day I go back to Oslo, lecture there Fri. and Sat. and then start for
                  home via Bergen.</p>
               <pb n="3"/>
@@ -51,9 +50,7 @@
               <closer>
                  <salute>I love you very much --</salute>
                  <signed>
-                    <persName sameAs="http://www.freebase.com/view/en/bertrand_russell">
                        B
-                    </persName>
                  </signed>
              </closer>
            </div>
