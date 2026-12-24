@@ -283,7 +283,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/TEI%20All.xml?organization_annotation_20261224151007416",
 	"type": "oa:Annotation",
 	"dcterms:created": "2026-12-24T20:10:07.416Z",
-	"dcterms:modified": "2026-12-24T20:10:07.416Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/lucaju",
 		"@type": [
@@ -310,7 +309,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/TEI%20All.xml?organization_annotation_20261224151007416#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p/orgName"
+			"rdf:value": "TEI/text/body/div/p/orgName[2]"
 		}
 	},
 	"oa:hasBody": {
@@ -556,6 +555,20 @@
 			"@type": "cito:Citation",
 			"dc:format": "text/plain",
 			"rdf:value": ""
+		},
+		{
+			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/TEI%20All.xml?citation_annotation_20261224151429550#Cites",
+			"@type": "cito:Citation",
+			"cito:hasCitingEntity": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/TEI%20All.xml?citation_annotation_20261224151429550",
+			"cito:hasCitedEntity": "https://www.test.org",
+			"cito:hasCitationEvent": "cito:cites"
+		},
+		{
+			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/TEI%20All.xml?citation_annotation_20261224151429550#Cites",
+			"@type": "cito:Citation",
+			"cito:hasCitingEntity": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/TEI%20All.xml?citation_annotation_20261224151429550",
+			"cito:hasCitedEntity": "https://www.test.org",
+			"cito:hasCitationEvent": "cito:cites"
 		},
 		{
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/TEI%20All.xml?citation_annotation_20261224151429550#Cites",
@@ -1011,11 +1024,11 @@
                  me, but wasn't. He is not on the telephone, so <title key="addressing machines" ref="http://vocab.getty.edu/aat/300421707" cert="high" level="a">I took a taxi to his address</title>, which
                  turned out to be a students' club with no one about on <rs key="Mebs, Gudrun. | Sonntagskind. | English" ref="http://viaf.org/viaf/182291196">Sundays</rs>, so I went to a hotel
                  feeling rather non-plussed<seg type="keyword"><term>Category</term></seg>. But presently he turned up. He had got<note type="scholarNote">A note</note> the<pb cert="high" xml:space="default" n="2"/>
-                 time of my arrival wrong, and 
+                 <persName>time</persName> of my <placeName>arrival</placeName> <orgName>wrong</orgName>, and 
                     when
                     
                   he had found he had missed me he phoned to every <orgName key="musée de Cluny" ref="http://viaf.org/viaf/159881129">hotel</orgName> in Oslo till he hit
-                 on the right one. He left me at 10, and then I had to do a Sunday Referee article.<note type="citation"><bibl><ref target="https://www.test.org"/><bibl/></bibl></note>
+                 on the right one. He left me at 10, and then I had to do a Sunday Referee article.<note type="citation"><bibl><ref target="https://www.test.org"/><bibl><bibl/></bibl></bibl></note>
                  Today my journey lasts from 9 till 9 - fortunately one of the most beautiful railway
                  journeys in the world. Tomorrow I lecture at Bergen to the <ref target="http://www.test.org">Anglo-Norwegian
                  Society</ref>. Next day I go back to Oslo, lecture there <choice><sic>Fri.</sic><corr>Friday</corr></choice> and Sat. and then start for
