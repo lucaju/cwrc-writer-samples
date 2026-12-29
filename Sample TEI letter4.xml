@@ -1453,10 +1453,9 @@
 					<title>Sample <persName key="Sir_Kobitch" ref="http://viaf.org/viaf/6324158127393015150007/">Letter</persName> - <persName key="Russell, Bertrand, 1872-1970." ref="http://viaf.org/viaf/36924137">Bertrand Russell</persName> to <persName cert="low" ref="http://viaf.org/viaf/7264159478058927990009/" key="Spence, Patricia" type="real">Patricia Spence</persName> - October 21, 1935</title>
 				</head>
 				<opener>
-					<note>
-						<p>Good writing due to shaky train</p><p>In train</p><p>
-							<placeName cert="high" ref="http://www.geonames.org/6453366">Oslo</placeName> to Bergen</p>
-					</note>
+					<note><p>Good writing due to shaky train</p>
+<p>In train</p>
+<p><placeName cert="high" ref="http://www.geonames.org/6453366">Oslo</placeName> to Bergen</p></note>
 					<dateline>
 						<date cert="high" when="1935-10-21">21.10.35</date>
 					</dateline>
@@ -1465,7 +1464,7 @@
 						<choice><sic>whn</sic><corr>when</corr></choice>
 					he had found he had missed me he phoned to every hotel<note type="annotation">Test</note> in Oslo till he hit on the right one. He left me at 10, and then I had to do a Sunday Referee article. Today my journey lasts from 9 till 9 - fortunately one of the most beautiful <choice><sic>railway</sic><corr>Rail way</corr></choice> journeys in the world. Tomorrow I lecture at <placeName cert="high" ref="http://www.geonames.org/6548528">Bergen</placeName> to the Anglo-Norwegian Society. Next day I go back to <ref target="http://www.exmaple.org">Oslo</ref>, lecture there Fri. and Sat. and then start for home via Bergen.</p>
 				<pb n="3"/>
-				<p><persName>Bull</persName> is a nice <placeName>young</placeName> <orgName>man</orgName> but incompetent - can't quite stand the communists, but finds the socialists too mild.</p>I am unhappily wondering what you are feeling<seg type="keyword"><term>Emotion</term></seg> about me.
+				<p><persName>Bull</persName> is a nice <placeName>young</placeName> <orgName>man</orgName> but <title>incompetent</title> - can't <rs>quite</rs> stand the communists, but finds the socialists too mild.</p>I am unhappily wondering what you are feeling<seg type="keyword"><term>Emotion</term></seg> about me.
 				<closer>
 					<salute>I love you very much -</salute>
 					<signed>
