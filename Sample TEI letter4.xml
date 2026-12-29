@@ -48,7 +48,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?correction_annotation_20190814164101124",
 	"type": "oa:Annotation",
 	"dcterms:created": "2019-08-14T20:41:01.124Z",
-	"dcterms:modified": "2019-08-14T20:41:01.124Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/ilovan",
 		"@type": [
@@ -68,15 +67,15 @@
 			"dc:format": "text/xml"
 		},
 		"oa:renderedVia": {
-			"@id": "http://localhost:3000",
+			"@id": "https://leaf-writer.leaf-vre.org",
 			"@type": "as:Application",
 			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "3.5.0"
+			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?correction_annotation_20190814164101124#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[2]/choice"
+			"rdf:value": "TEI/text/body/p[2]/choice"
 		}
 	},
 	"oa:hasBody": {
@@ -85,11 +84,11 @@
 		"rdf:value": "when"
 	},
 	"as:generator": {
-		"@id": "http://localhost:3000",
+		"@id": "https://leaf-writer.leaf-vre.org",
 		"@type": "as:Application",
 		"rdfs:label": "LEAF-Writer",
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "3.5.0"
+		"schema:softwareVersion": "4.3.2"
 	}
 }]]>
         </rdf:Description>
@@ -128,7 +127,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?date_annotation_20190814164101125",
 	"type": "oa:Annotation",
 	"dcterms:created": "2019-08-14T20:41:01.125Z",
-	"dcterms:modified": "2019-08-14T20:41:01.125Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/ilovan",
 		"@type": [
@@ -148,15 +146,15 @@
 			"dc:format": "text/xml"
 		},
 		"oa:renderedVia": {
-			"@id": "http://localhost:3000",
+			"@id": "https://leaf-writer.leaf-vre.org",
 			"@type": "as:Application",
 			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "3.5.0"
+			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?date_annotation_20190814164101125#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/opener/dateline/date"
+			"rdf:value": "TEI/text/body/opener/dateline/date"
 		}
 	},
 	"oa:hasBody": {
@@ -164,11 +162,11 @@
 		"rdf:value": "1935-10-21"
 	},
 	"as:generator": {
-		"@id": "http://localhost:3000",
+		"@id": "https://leaf-writer.leaf-vre.org",
 		"@type": "as:Application",
 		"rdfs:label": "LEAF-Writer",
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "3.5.0"
+		"schema:softwareVersion": "4.3.2"
 	}
 }]]>
         </rdf:Description>
@@ -207,7 +205,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?person_annotation_20211220120635676",
 	"type": "oa:Annotation",
 	"dcterms:created": "2021-12-20T17:06:35.676Z",
-	"dcterms:modified": "2021-12-20T17:06:35.676Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/ilovan",
 		"@type": [
@@ -227,15 +224,15 @@
 			"dc:format": "text/xml"
 		},
 		"oa:renderedVia": {
-			"@id": "http://localhost:3000",
+			"@id": "https://leaf-writer.leaf-vre.org",
 			"@type": "as:Application",
 			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "3.5.0"
+			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?person_annotation_20211220120635676#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/head/title/persName[3]"
+			"rdf:value": "TEI/text/body/head/title/persName[3]"
 		}
 	},
 	"oa:hasBody": {
@@ -244,11 +241,11 @@
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
-		"@id": "http://localhost:3000",
+		"@id": "https://leaf-writer.leaf-vre.org",
 		"@type": "as:Application",
 		"rdfs:label": "LEAF-Writer",
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "3.5.0"
+		"schema:softwareVersion": "4.3.2"
 	},
 	"cwrc:hasCertainty": "cwrc:low"
 }]]>
@@ -288,7 +285,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?person_annotation_20190814164101127",
 	"type": "oa:Annotation",
 	"dcterms:created": "2019-08-14T20:41:01.127Z",
-	"dcterms:modified": "2019-08-14T20:41:01.127Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/ilovan",
 		"@type": [
@@ -308,15 +304,15 @@
 			"dc:format": "text/xml"
 		},
 		"oa:renderedVia": {
-			"@id": "http://localhost:3000",
+			"@id": "https://leaf-writer.leaf-vre.org",
 			"@type": "as:Application",
 			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "3.5.0"
+			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?person_annotation_20190814164101127#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/closer/signed/persName/persName"
+			"rdf:value": "TEI/text/body/closer/signed/persName/persName"
 		}
 	},
 	"oa:hasBody": {
@@ -325,11 +321,11 @@
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
-		"@id": "http://localhost:3000",
+		"@id": "https://leaf-writer.leaf-vre.org",
 		"@type": "as:Application",
 		"rdfs:label": "LEAF-Writer",
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "3.5.0"
+		"schema:softwareVersion": "4.3.2"
 	},
 	"cwrc:hasCertainty": "cwrc:high"
 }]]>
@@ -369,7 +365,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?place_annotation_20190814164101129",
 	"type": "oa:Annotation",
 	"dcterms:created": "2019-08-14T20:41:01.129Z",
-	"dcterms:modified": "2019-08-14T20:41:01.129Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/ilovan",
 		"@type": [
@@ -389,15 +384,15 @@
 			"dc:format": "text/xml"
 		},
 		"oa:renderedVia": {
-			"@id": "http://localhost:3000",
+			"@id": "https://leaf-writer.leaf-vre.org",
 			"@type": "as:Application",
 			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "3.5.0"
+			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?place_annotation_20190814164101129#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/opener/note/p[3]/placeName"
+			"rdf:value": "TEI/text/body/opener/note/p[3]/placeName"
 		}
 	},
 	"oa:hasBody": {
@@ -406,11 +401,11 @@
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
-		"@id": "http://localhost:3000",
+		"@id": "https://leaf-writer.leaf-vre.org",
 		"@type": "as:Application",
 		"rdfs:label": "LEAF-Writer",
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "3.5.0"
+		"schema:softwareVersion": "4.3.2"
 	},
 	"cwrc:hasCertainty": "cwrc:high"
 }]]>
@@ -450,7 +445,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?place_annotation_20190814164101130",
 	"type": "oa:Annotation",
 	"dcterms:created": "2019-08-14T20:41:01.130Z",
-	"dcterms:modified": "2019-08-14T20:41:01.130Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/ilovan",
 		"@type": [
@@ -470,15 +464,15 @@
 			"dc:format": "text/xml"
 		},
 		"oa:renderedVia": {
-			"@id": "http://localhost:3000",
+			"@id": "https://leaf-writer.leaf-vre.org",
 			"@type": "as:Application",
 			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "3.5.0"
+			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?place_annotation_20190814164101130#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[2]/placeName"
+			"rdf:value": "TEI/text/body/p[2]/placeName"
 		}
 	},
 	"oa:hasBody": {
@@ -487,11 +481,11 @@
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
-		"@id": "http://localhost:3000",
+		"@id": "https://leaf-writer.leaf-vre.org",
 		"@type": "as:Application",
 		"rdfs:label": "LEAF-Writer",
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "3.5.0"
+		"schema:softwareVersion": "4.3.2"
 	},
 	"cwrc:hasCertainty": "cwrc:high"
 }]]>
@@ -531,6 +525,7 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?place_annotation_20190814164101131",
 	"type": "oa:Annotation",
 	"dcterms:created": "2019-08-14T20:41:01.131Z",
+	"dcterms:modified": "2019-08-14T20:41:01.131Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/ilovan",
 		"@type": [
@@ -550,15 +545,15 @@
 			"dc:format": "text/xml"
 		},
 		"oa:renderedVia": {
-			"@id": "http://localhost:3000",
+			"@id": "https://leaf-writer.leaf-vre.org",
 			"@type": "as:Application",
 			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "3.5.0"
+			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?place_annotation_20190814164101131#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p/placeName[2]"
+			"rdf:value": "TEI/text/body/p/placeName[2]"
 		}
 	},
 	"oa:hasBody": {
@@ -567,11 +562,11 @@
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
-		"@id": "http://localhost:3000",
+		"@id": "https://leaf-writer.leaf-vre.org",
 		"@type": "as:Application",
 		"rdfs:label": "LEAF-Writer",
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "3.5.0"
+		"schema:softwareVersion": "4.3.2"
 	},
 	"cwrc:hasCertainty": "cwrc:high"
 }]]>
@@ -611,6 +606,7 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?person_annotation_20260902191107894",
 	"type": "oa:Annotation",
 	"dcterms:created": "2026-09-02T23:11:07.894Z",
+	"dcterms:modified": "2026-09-02T23:11:07.894Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/lucaju",
 		"@type": [
@@ -637,7 +633,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?person_annotation_20260902191107894#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/head/title/persName[2]"
+			"rdf:value": "TEI/text/body/head/title/persName[2]"
 		}
 	},
 	"oa:hasBody": {
@@ -689,7 +685,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?place_annotation_20240731212201288",
 	"type": "oa:Annotation",
 	"dcterms:created": "2024-08-01T01:22:01.288Z",
-	"dcterms:modified": "2024-08-01T01:22:01.288Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/lucaju",
 		"@type": [
@@ -708,15 +703,15 @@
 			"dc:format": "text/xml"
 		},
 		"oa:renderedVia": {
-			"@id": "http://localhost:3000",
+			"@id": "https://leaf-writer.leaf-vre.org",
 			"@type": "as:Application",
 			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "3.5.0"
+			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?place_annotation_20240731212201288#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p/placeName"
+			"rdf:value": "TEI/text/body/p/placeName"
 		}
 	},
 	"oa:hasBody": {
@@ -725,11 +720,11 @@
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
-		"@id": "http://localhost:3000",
+		"@id": "https://leaf-writer.leaf-vre.org",
 		"@type": "as:Application",
 		"rdfs:label": "LEAF-Writer",
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "3.5.0"
+		"schema:softwareVersion": "4.3.2"
 	}
 }]]>
         </rdf:Description>
@@ -768,7 +763,6 @@
 	"id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?thing_annotation_20261119135005764",
 	"type": "oa:Annotation",
 	"dcterms:created": "2026-11-19T18:50:05.764Z",
-	"dcterms:modified": "2026-11-19T18:50:05.764Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/lucaju",
 		"@type": [
@@ -795,7 +789,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?thing_annotation_20261119135005764#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p/rs"
+			"rdf:value": "TEI/text/body/p/rs"
 		}
 	},
 	"oa:hasBody": {
@@ -874,7 +868,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?organization_annotation_20261229120957999#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[2]/orgName"
+			"rdf:value": "TEI/text/body/p[2]/orgName"
 		}
 	},
 	"oa:hasBody": {
@@ -953,7 +947,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?work_annotation_20261229121010620#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p/title"
+			"rdf:value": "TEI/text/body/p/title"
 		}
 	},
 	"oa:hasBody": {
@@ -1032,7 +1026,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?citation_annotation_20261229121032117#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[2]/note"
+			"rdf:value": "TEI/text/body/p[2]/note"
 		}
 	},
 	"oa:hasBody": [
@@ -1120,7 +1114,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?note_annotation_20261229121045053#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[2]/note[2]"
+			"rdf:value": "TEI/text/body/p[2]/note[2]"
 		}
 	},
 	"oa:hasBody": {
@@ -1199,7 +1193,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?correction_annotation_20261229121106056#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[2]/choice[2]"
+			"rdf:value": "TEI/text/body/p[2]/choice[2]"
 		}
 	},
 	"oa:hasBody": {
@@ -1278,7 +1272,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?keyword_annotation_20261229121119562#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[4]/seg"
+			"rdf:value": "TEI/text/body/seg"
 		}
 	},
 	"oa:hasBody": {
@@ -1357,7 +1351,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/lucaju/cwrc-writer-samples/main/Sample%20TEI%20letter4.xml?link_annotation_20261229121141978#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[2]/ref"
+			"rdf:value": "TEI/text/body/p[2]/ref"
 		}
 	},
 	"oa:hasBody": {
@@ -1376,7 +1370,7 @@
       </rdf:RDF></xenoData></teiHeader>
 	<text>
 		<body>
-			<div type="letter">
+			
 				<head>
 					<title>Sample <persName key="Sir_Kobitch" ref="http://viaf.org/viaf/6324158127393015150007/">Letter</persName> - <persName key="Russell, Bertrand, 1872-1970." ref="http://viaf.org/viaf/36924137">Bertrand Russell</persName> to <persName cert="low" ref="http://viaf.org/viaf/7264159478058927990009/" key="Spence, Patricia" type="real">Patricia Spence</persName> - October 21, 1935</title>
 				</head>
@@ -1393,7 +1387,7 @@
 						<choice><sic>whn</sic><corr>when</corr></choice>
 					he had found he had missed me he phoned to every hotel<note type="annotation">Test</note> in Oslo till he hit on the right one. He left me at 10, and then I had to do a Sunday Referee article. Today my journey lasts from 9 till 9 - fortunately one of the most beautiful <choice><sic>railway</sic><corr>Rail way</corr></choice> journeys in the world. Tomorrow I lecture at <placeName cert="high" ref="http://www.geonames.org/6548528">Bergen</placeName> to the Anglo-Norwegian Society. Next day I go back to <ref target="http://www.exmaple.org">Oslo</ref>, lecture there Fri. and Sat. and then start for home via Bergen.</p>
 				<pb n="3"/>
-				<p>Bull is a nice young man but incompetent - can't quite stand the communists, but finds the socialists too mild.</p><p>I am unhappily wondering what you are feeling<seg type="keyword"><term>Emotion</term></seg> about me.</p>
+				<p>Bull is a nice young man but incompetent - can't quite stand the communists, but finds the socialists too mild.</p>I am unhappily wondering what you are feeling<seg type="keyword"><term>Emotion</term></seg> about me.
 				<closer>
 					<salute>I love you very much -</salute>
 					<signed>
@@ -1402,7 +1396,7 @@
 						</persName>
 					</signed>
 				</closer>
-			</div>
+			
 		</body>
 	</text>
 </TEI>
